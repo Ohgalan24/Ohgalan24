@@ -47,8 +47,8 @@ Custom CRMs, a cold-call "command center" (pipeline + scripts + follow-ups in a 
 
 ## 📫 Get in touch
 
-- 📧 Email: _add your professional email here_
-- 💼 LinkedIn: _add your LinkedIn URL here_
+- 📧 Email: oswaldo@revenue-leaks.com
+- 💼 LinkedIn: (https://www.linkedin.com/in/ogalan)
 - 🌐 Web: https://revenue-leaks.com
 
 ---
