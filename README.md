@@ -45,10 +45,17 @@ Custom CRMs, a cold-call "command center" (pipeline + scripts + follow-ups in a 
 
 ---
 
+## 🧪 Open-source samples
+
+- **[site-audit-engine](https://github.com/Ohgalan24/site-audit-engine)** — dependency-free Python auditor that scores any website for paid-ads usage, SEO gaps and AI-readability.
+- **[sales-command-center](https://github.com/Ohgalan24/sales-command-center)** — single-file sales CRM (pipeline, follow-ups, scripts). ▶ **[Live demo](https://sales-command-center-demo.pages.dev)**
+
+---
+
 ## 📫 Get in touch
 
-- 📧 Email: oswaldo@revenue-leaks.com
-- 💼 LinkedIn: (https://www.linkedin.com/in/ogalan)
+- 📧 Email: _add your professional email here_
+- 💼 LinkedIn: _add your LinkedIn URL here_
 - 🌐 Web: https://revenue-leaks.com
 
 ---
